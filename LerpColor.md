@@ -13,6 +13,3 @@ local col = GCore.Lib:LerpColor(
 
 surface.SetDrawColor(col)
 surface.DrawRect(0,0,w,h)
-```
-* ### SetHeaderColor(color Background, color Text)
-```
