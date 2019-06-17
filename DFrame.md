@@ -29,3 +29,5 @@ local frame = vgui.Create("GCore:DFrame")
     :SetDraggable(true)
     :MakePopup()
 ```
+* ### FadeIn( int Time )
+* ### FadeOut( int Time, bool Close, callback )
