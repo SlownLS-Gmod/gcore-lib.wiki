@@ -19,3 +19,7 @@ local btn = vgui.Create("GCore:DButton",frame)
     :SetDefaultText('Valider',{type="fas",size=18,unicode="f00c"})
     :SetBackgroundColor(Color(255,255,255),Color(0,0,0))
 ```
+* ### SetBorderRadius(number raduis)
+* ### SetTextAlign(number align)
+* ### SetTextPos(number x, number y)
+* ### AddOptionMenu(array {{name="",func=function() end}})
