@@ -30,3 +30,4 @@ for k,v in SortedPairs(player.getAll()) do
 end    
 ```
 * ### PaintScrollBar( color base, color up, color down, color grip )
+* ### SetHideButtons( bool true/false )
